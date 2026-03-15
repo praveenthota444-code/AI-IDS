@@ -1,0 +1,5 @@
+{
+  "name": "Remix: AI Intrusion Detection System",
+  "description": "A machine learning based network intrusion detection system (IDS) that classifies traffic as normal or various types of attacks using the NSL-KDD dataset structure.",
+  "requestFramePermissions": []
+}
